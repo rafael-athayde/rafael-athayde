@@ -16,7 +16,6 @@ Atualmente estou desenvolvendo minha base em programação, algoritmos e engenha
 
 ### Linguagens
 
-- Java
 - C++
 
 ### Atualmente estudando
